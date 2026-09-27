@@ -5,6 +5,39 @@
   "axiDesign": false,
   "entries": [
     {
+      "id": "20260927-191258-jgmh",
+      "title": "Leo Altyr",
+      "commanders": [
+        "Leo Altyr"
+      ],
+      "guild": {
+        "id": "149BDE3E-32A2-EA11-81AA-A77AA130EAB8",
+        "name": "Resistànce",
+        "tag": "RE"
+      },
+      "dateStart": "2026-09-27T11:12:58.000Z",
+      "dateEnd": "2026-09-27T12:02:19.830Z",
+      "dateLabel": "9/27/2026, 7:12:58 PM - 9/27/2026, 8:02:19 PM",
+      "url": "https://Brendoffz.github.io/Logs/?report=20260927-191258-jgmh",
+      "summary": {
+        "borderlandsPct": 0.3888888888888889,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 22,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 14,
+            "color": "#22c55e"
+          }
+        ],
+        "avgSquadSize": 15,
+        "avgEnemySize": 22
+      }
+    },
+    {
       "id": "20260924-183953-0yxt",
       "title": "Leo Altyr",
       "commanders": [
