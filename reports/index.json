@@ -1,9 +1,42 @@
 {
   "colorPalette": "electric-blue",
-  "glassSurfaces": true,
-  "glassmorphic": false,
-  "axiDesign": false,
+  "axiTheme": "default",
+  "glass": false,
+  "glassSurfaces": false,
+  "generator": {
+    "app": "axibridge",
+    "version": "3.25.0"
+  },
   "entries": [
+    {
+      "id": "20261211-210652-f3z8",
+      "title": "Platinum Colonel",
+      "commanders": [
+        "Platinum Colonel"
+      ],
+      "guild": {
+        "id": "231B2B1F-053B-F011-81A9-8FB5CFBE7766",
+        "name": "Dodge Of Faith",
+        "tag": "DDG"
+      },
+      "dateStart": "2026-12-11T13:06:52.000Z",
+      "dateEnd": "2026-12-11T13:56:02.719Z",
+      "dateLabel": "12/11/2026, 9:06:52 PM - 12/11/2026, 9:56:02 PM",
+      "url": "https://Brendoffz.github.io/Logs/?report=20261211-210652-f3z8",
+      "publishedBy": "Brendoffz",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Edge of the Mists",
+            "value": 29,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 15,
+        "avgEnemySize": 15
+      }
+    },
     {
       "id": "20260930-214041-gyjd",
       "title": "Illusionsgodx",
